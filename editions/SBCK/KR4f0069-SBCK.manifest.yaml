@@ -87,139 +87,343 @@ assets:
   - {seq: 32, role: markers, filename: assets/KR4f0069_032-SBCK.markers.yaml, hash: 'sha256:9df242f74ab03d7e98849aa9c60824827e8fb9bbb03955823445583c4ee369fe'}
   - {seq: 33, role: markers, filename: assets/KR4f0069_033-SBCK.markers.yaml, hash: 'sha256:8c3694d92aafdb453bd7b96da92b0cd02183cd9fecb0b52bb595cf6a4c14fe47'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR4f0069_SBCK_000-1a, span: [body, 0, 15267]}
+- ref:
+    seq: 0
+    marker_id: KR4f0069_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 15267
   label: juan 000
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR4f0069_SBCK_001-1a, span: [body, 0, 17239]}
+- ref:
+    seq: 1
+    marker_id: KR4f0069_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 17239
   label: juan 001
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR4f0069_SBCK_002-1a, span: [body, 0, 18116]}
+- ref:
+    seq: 2
+    marker_id: KR4f0069_SBCK_002-1a
+    span:
+    - body
+    - 0
+    - 18116
   label: juan 002
   type: section
   level: 1
-- ref: {seq: 3, marker_id: KR4f0069_SBCK_003-1a, span: [body, 0, 23203]}
+- ref:
+    seq: 3
+    marker_id: KR4f0069_SBCK_003-1a
+    span:
+    - body
+    - 0
+    - 23203
   label: juan 003
   type: section
   level: 1
-- ref: {seq: 4, marker_id: KR4f0069_SBCK_004-1a, span: [body, 0, 19162]}
+- ref:
+    seq: 4
+    marker_id: KR4f0069_SBCK_004-1a
+    span:
+    - body
+    - 0
+    - 19162
   label: juan 004
   type: section
   level: 1
-- ref: {seq: 5, marker_id: KR4f0069_SBCK_005-1a, span: [body, 0, 23845]}
+- ref:
+    seq: 5
+    marker_id: KR4f0069_SBCK_005-1a
+    span:
+    - body
+    - 0
+    - 23845
   label: juan 005
   type: section
   level: 1
-- ref: {seq: 6, marker_id: KR4f0069_SBCK_006-1a, span: [body, 0, 31260]}
+- ref:
+    seq: 6
+    marker_id: KR4f0069_SBCK_006-1a
+    span:
+    - body
+    - 0
+    - 31260
   label: juan 006
   type: section
   level: 1
-- ref: {seq: 7, marker_id: KR4f0069_SBCK_007-1a, span: [body, 0, 22910]}
+- ref:
+    seq: 7
+    marker_id: KR4f0069_SBCK_007-1a
+    span:
+    - body
+    - 0
+    - 22910
   label: juan 007
   type: section
   level: 1
-- ref: {seq: 8, marker_id: KR4f0069_SBCK_008-1a, span: [body, 0, 14935]}
+- ref:
+    seq: 8
+    marker_id: KR4f0069_SBCK_008-1a
+    span:
+    - body
+    - 0
+    - 14935
   label: juan 008
   type: section
   level: 1
-- ref: {seq: 9, marker_id: KR4f0069_SBCK_009-1a, span: [body, 0, 27829]}
+- ref:
+    seq: 9
+    marker_id: KR4f0069_SBCK_009-1a
+    span:
+    - body
+    - 0
+    - 27829
   label: juan 009
   type: section
   level: 1
-- ref: {seq: 10, marker_id: KR4f0069_SBCK_010-1a, span: [body, 0, 19368]}
+- ref:
+    seq: 10
+    marker_id: KR4f0069_SBCK_010-1a
+    span:
+    - body
+    - 0
+    - 19368
   label: juan 010
   type: section
   level: 1
-- ref: {seq: 11, marker_id: KR4f0069_SBCK_011-1a, span: [body, 0, 19974]}
+- ref:
+    seq: 11
+    marker_id: KR4f0069_SBCK_011-1a
+    span:
+    - body
+    - 0
+    - 19974
   label: juan 011
   type: section
   level: 1
-- ref: {seq: 12, marker_id: KR4f0069_SBCK_012-1a, span: [body, 0, 20669]}
+- ref:
+    seq: 12
+    marker_id: KR4f0069_SBCK_012-1a
+    span:
+    - body
+    - 0
+    - 20669
   label: juan 012
   type: section
   level: 1
-- ref: {seq: 13, marker_id: KR4f0069_SBCK_013-1a, span: [body, 0, 23724]}
+- ref:
+    seq: 13
+    marker_id: KR4f0069_SBCK_013-1a
+    span:
+    - body
+    - 0
+    - 23724
   label: juan 013
   type: section
   level: 1
-- ref: {seq: 14, marker_id: KR4f0069_SBCK_014-1a, span: [body, 0, 21871]}
+- ref:
+    seq: 14
+    marker_id: KR4f0069_SBCK_014-1a
+    span:
+    - body
+    - 0
+    - 21871
   label: juan 014
   type: section
   level: 1
-- ref: {seq: 15, marker_id: KR4f0069_SBCK_015-1a, span: [body, 0, 22636]}
+- ref:
+    seq: 15
+    marker_id: KR4f0069_SBCK_015-1a
+    span:
+    - body
+    - 0
+    - 22636
   label: juan 015
   type: section
   level: 1
-- ref: {seq: 16, marker_id: KR4f0069_SBCK_016-1a, span: [body, 0, 21402]}
+- ref:
+    seq: 16
+    marker_id: KR4f0069_SBCK_016-1a
+    span:
+    - body
+    - 0
+    - 21402
   label: juan 016
   type: section
   level: 1
-- ref: {seq: 17, marker_id: KR4f0069_SBCK_017-1a, span: [body, 0, 24826]}
+- ref:
+    seq: 17
+    marker_id: KR4f0069_SBCK_017-1a
+    span:
+    - body
+    - 0
+    - 24826
   label: juan 017
   type: section
   level: 1
-- ref: {seq: 18, marker_id: KR4f0069_SBCK_018-1a, span: [body, 0, 20722]}
+- ref:
+    seq: 18
+    marker_id: KR4f0069_SBCK_018-1a
+    span:
+    - body
+    - 0
+    - 20722
   label: juan 018
   type: section
   level: 1
-- ref: {seq: 19, marker_id: KR4f0069_SBCK_019-1a, span: [body, 0, 18085]}
+- ref:
+    seq: 19
+    marker_id: KR4f0069_SBCK_019-1a
+    span:
+    - body
+    - 0
+    - 18085
   label: juan 019
   type: section
   level: 1
-- ref: {seq: 20, marker_id: KR4f0069_SBCK_020-1a, span: [body, 0, 32151]}
+- ref:
+    seq: 20
+    marker_id: KR4f0069_SBCK_020-1a
+    span:
+    - body
+    - 0
+    - 32151
   label: juan 020
   type: section
   level: 1
-- ref: {seq: 21, marker_id: KR4f0069_SBCK_021-1a, span: [body, 0, 22356]}
+- ref:
+    seq: 21
+    marker_id: KR4f0069_SBCK_021-1a
+    span:
+    - body
+    - 0
+    - 22356
   label: juan 021
   type: section
   level: 1
-- ref: {seq: 22, marker_id: KR4f0069_SBCK_022-1a, span: [body, 0, 19799]}
+- ref:
+    seq: 22
+    marker_id: KR4f0069_SBCK_022-1a
+    span:
+    - body
+    - 0
+    - 19799
   label: juan 022
   type: section
   level: 1
-- ref: {seq: 23, marker_id: KR4f0069_SBCK_023-1a, span: [body, 0, 22022]}
+- ref:
+    seq: 23
+    marker_id: KR4f0069_SBCK_023-1a
+    span:
+    - body
+    - 0
+    - 22022
   label: juan 023
   type: section
   level: 1
-- ref: {seq: 24, marker_id: KR4f0069_SBCK_024-1a, span: [body, 0, 15725]}
+- ref:
+    seq: 24
+    marker_id: KR4f0069_SBCK_024-1a
+    span:
+    - body
+    - 0
+    - 15725
   label: juan 024
   type: section
   level: 1
-- ref: {seq: 25, marker_id: KR4f0069_SBCK_025-1a, span: [body, 0, 27182]}
+- ref:
+    seq: 25
+    marker_id: KR4f0069_SBCK_025-1a
+    span:
+    - body
+    - 0
+    - 27182
   label: juan 025
   type: section
   level: 1
-- ref: {seq: 26, marker_id: KR4f0069_SBCK_026-1a, span: [body, 0, 24222]}
+- ref:
+    seq: 26
+    marker_id: KR4f0069_SBCK_026-1a
+    span:
+    - body
+    - 0
+    - 24222
   label: juan 026
   type: section
   level: 1
-- ref: {seq: 27, marker_id: KR4f0069_SBCK_027-1a, span: [body, 0, 29569]}
+- ref:
+    seq: 27
+    marker_id: KR4f0069_SBCK_027-1a
+    span:
+    - body
+    - 0
+    - 29569
   label: juan 027
   type: section
   level: 1
-- ref: {seq: 28, marker_id: KR4f0069_SBCK_028-1a, span: [body, 0, 18783]}
+- ref:
+    seq: 28
+    marker_id: KR4f0069_SBCK_028-1a
+    span:
+    - body
+    - 0
+    - 18783
   label: juan 028
   type: section
   level: 1
-- ref: {seq: 29, marker_id: KR4f0069_SBCK_029-1a, span: [body, 0, 18638]}
+- ref:
+    seq: 29
+    marker_id: KR4f0069_SBCK_029-1a
+    span:
+    - body
+    - 0
+    - 18638
   label: juan 029
   type: section
   level: 1
-- ref: {seq: 30, marker_id: KR4f0069_SBCK_030-1a, span: [body, 0, 16041]}
+- ref:
+    seq: 30
+    marker_id: KR4f0069_SBCK_030-1a
+    span:
+    - body
+    - 0
+    - 16041
   label: juan 030
   type: section
   level: 1
-- ref: {seq: 31, marker_id: KR4f0069_SBCK_031-1a, span: [body, 0, 24094]}
+- ref:
+    seq: 31
+    marker_id: KR4f0069_SBCK_031-1a
+    span:
+    - body
+    - 0
+    - 24094
   label: juan 031
   type: section
   level: 1
-- ref: {seq: 32, marker_id: KR4f0069_SBCK_032-1a, span: [body, 0, 10888]}
+- ref:
+    seq: 32
+    marker_id: KR4f0069_SBCK_032-1a
+    span:
+    - body
+    - 0
+    - 10888
   label: juan 032
   type: section
   level: 1
-- ref: {seq: 33, marker_id: KR4f0069_SBCK_033-1a, span: [body, 0, 12506]}
+- ref:
+    seq: 33
+    marker_id: KR4f0069_SBCK_033-1a
+    span:
+    - body
+    - 0
+    - 12506
   label: juan 033
   type: section
   level: 1
