@@ -703,6 +703,7 @@ markers:
   - {type: line-break, offset: 1985, content: '', id: KR4f0069_SBCK_008-6b06}
   - {type: indent, offset: 1985, content: 　　　, id: KR4f0069_krp_008-bkkind24}
   - {type: punctuation, offset: 1990, content: (, id: KR4f0069_krp_008-bkkpn1}
+  - {type: voice, offset: 1990, length: 18, name: note, id: n1}
   - {type: substitution, offset: 1994, original: 皷, replacement: 鼓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17555}}
   - {type: punctuation, offset: 1997, content: /, id: KR4f0069_krp_008-bkkpn2}
   - {type: punctuation, offset: 2000, content: /, id: KR4f0069_krp_008-bkkpn3}
@@ -1275,6 +1276,7 @@ markers:
   - {type: line-break, offset: 3366, content: '', id: KR4f0069_SBCK_008-11a03}
   - {type: indent, offset: 3366, content: 　　, id: KR4f0069_krp_008-bkkind49}
   - {type: punctuation, offset: 3375, content: (, id: KR4f0069_krp_008-bkkpn5}
+  - {type: voice, offset: 3375, length: 59, name: note, id: n2}
   - {type: punctuation, offset: 3378, content: /, id: KR4f0069_krp_008-bkkpn6}
   - {type: variant, offset: 3383, length: 1, content: 氣, SBCK: 􅂔}
   - {type: punctuation, offset: 3387, content: /, id: KR4f0069_krp_008-bkkpn7}
@@ -6261,6 +6263,7 @@ markers:
       ', id: KR4f0069_krp_008-bkkkrnewl1119}
   - {type: line-break, offset: 14891, content: '', id: KR4f0069_SBCK_008-53b01}
   - {type: punctuation, offset: 14895, content: (, id: KR4f0069_krp_008-bkkpn12}
+  - {type: voice, offset: 14895, length: 40, name: note, id: n3}
   - {type: punctuation, offset: 14915, content: /, id: KR4f0069_krp_008-bkkpn13}
   - {type: variant, offset: 14933, length: 1, content: 𣪚, SBCK: 􅄆}
   - {type: punctuation, offset: 14935, content: ), id: KR4f0069_krp_008-bkkpn14}
@@ -6276,4 +6279,4 @@ markers:
 
       ', id: KR4f0069_krp_008-bkkkrnewl1122}
   back: []
-hash: sha256:ebd2ea149ae0749c0471231e0f05c2e2d9ba2b562944069f07a76084fad5f4fe
+hash: sha256:6b5324716dfcc7b108cdf174a157772f63e8eedb8815df9c4c51bfb28ab61772

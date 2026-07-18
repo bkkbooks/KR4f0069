@@ -6274,6 +6274,7 @@ markers:
   - {type: line-break, offset: 17406, content: '', id: KR4f0069_SBCK_002-51b06}
   - {type: indent, offset: 17406, content: 　, id: KR4f0069_krp_002-bkkind244}
   - {type: punctuation, offset: 17408, content: (, id: KR4f0069_krp_002-bkkpn1}
+  - {type: voice, offset: 17408, length: 155, name: note, id: n1}
   - {type: punctuation, offset: 17413, content: /, id: KR4f0069_krp_002-bkkpn2}
   - {type: variant, offset: 17416, length: 1, content: 樹, SBCK: 􅀣}
   - {type: substitution, offset: 17422, original: 烟, replacement: 煙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17207}}
@@ -6521,4 +6522,4 @@ markers:
 
       ', id: KR4f0069_krp_002-bkkkrnewl1144}
   back: []
-hash: sha256:c48e9767fe712877937482607b83dd475a8db796d64fd967e7d8c89ed317b08d
+hash: sha256:a83de265e3f8850c046630be7d9e2104569e6ce3a6e27cfe6427d75d7c47473e
